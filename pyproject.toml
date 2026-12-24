@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dafeiyu-commands"
+version = "0.1.0"
+description = "斜杠命令系统：命令注册、别名、权限校验、参数解析与统一分发的独立实现"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+
+[tool.setuptools]
+py-modules = ["dafeiyu_commands"]
